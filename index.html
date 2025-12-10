@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Банк заданий: Информатика</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="data/questions.js"></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="topbar-left">
+        <h1>Банк заданий: Информатика</h1>
+        <p class="subtitle">Школьная программа · 5–11 классы · уровни сложности</p>
+    </div>
+    <div class="topbar-right">
+            <div id="custom-questions-list"></div>
+        <div style="margin-top: 20px; display: flex; gap: 12px; flex-wrap: wrap;">
+  <button class="btn-ghost" onclick="addCustomQuestion()">➕ Добавить вопрос</button>
+  <button class="btn-primary" onclick="exportCustomVariant()">📥 Сохранить в консоль</button>
+            <button class="btn-ghost">Избранное</button>
+        <button class="btn-ghost">Портфель</button>
+</div>
+
+
+    </div>
+</header>
+
+<div class="filters-row">
+    <select id="filter-section">
+        <option value="">Раздел</option>
+        <!-- заполнится автоматически из вопросов -->
+    </select>
+
+    <select id="filter-theme">
+        <option value="">Тема</option>
+    </select>
+
+    <select id="filter-level">
+        <option value="">Уровень</option>
+        <option value="Лёгкий">Лёгкий</option>
+        <option value="Средний">Средний</option>
+        <option value="Высокий">Высокий</option>
+    </select>
+
+    <select id="filter-source">
+        <option value="">Источник</option>
+    </select>
+
+    <input id="filter-search" type="text" placeholder="Поиск по тексту задания...">
+
+</div>
+
+<main class="content">
+    <div class="content-header">
+        <span id="tasks-count">Всего: 0 заданий</span>
+        <select id="sort-order">
+            <option value="old">Сначала старые</option>
+            <option value="new">Сначала новые</option>
+            <option value="easy">Сначала лёгкие</option>
+            <option value="hard">Сначала сложные</option>
+        </select>
+    </div>
+
+    <div id="questions-list"></div>
+</main>
+
+</body>
+</html>
